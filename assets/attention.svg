@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="387" viewBox="0 0 1100 387" role="img" aria-labelledby="title">
+<title id="title">First-layer attention received by node 0 on Cora</title>
+<rect width="100%" height="100%" rx="18" fill="#f1f6f9"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#142e45">
+<text x="30" y="42" font-size="26" font-weight="bold">Cora &#183; Attention received by node 0</text>
+<text x="1070" y="41" text-anchor="end" font-size="18">Layer 1 &#183; Seed 0</text>
+<g font-size="19"><text x="30" y="90">Source</text>
+<text x="30" y="134" font-weight="bold">633</text>
+<text x="30" y="188" font-weight="bold">1862</text>
+<text x="30" y="242" font-weight="bold">2582</text>
+<text x="30" y="296" font-weight="bold">0 (self)</text>
+<text x="243" y="90" text-anchor="middle">Head 1</text>
+<rect x="191" y="105" rx="6" width="104" height="48" fill="#ec9249" opacity="0.094"/>
+<text x="243" y="136" text-anchor="middle">24.88%</text>
+<rect x="191" y="159" rx="6" width="104" height="48" fill="#009b87" opacity="0.152"/>
+<text x="243" y="190" text-anchor="middle">25.60%</text>
+<rect x="191" y="213" rx="6" width="104" height="48" fill="#ec9249" opacity="0.117"/>
+<text x="243" y="244" text-anchor="middle">24.69%</text>
+<rect x="191" y="267" rx="6" width="104" height="48" fill="#ec9249" opacity="0.102"/>
+<text x="243" y="298" text-anchor="middle">24.82%</text>
+<text x="353" y="90" text-anchor="middle">Head 2</text>
+<rect x="301" y="105" rx="6" width="104" height="48" fill="#009b87" opacity="0.082"/>
+<text x="353" y="136" text-anchor="middle">25.02%</text>
+<rect x="301" y="159" rx="6" width="104" height="48" fill="#ec9249" opacity="0.112"/>
+<text x="353" y="190" text-anchor="middle">24.73%</text>
+<rect x="301" y="213" rx="6" width="104" height="48" fill="#009b87" opacity="0.207"/>
+<text x="353" y="244" text-anchor="middle">26.06%</text>
+<rect x="301" y="267" rx="6" width="104" height="48" fill="#ec9249" opacity="0.177"/>
+<text x="353" y="298" text-anchor="middle">24.19%</text>
+<text x="463" y="90" text-anchor="middle">Head 3</text>
+<rect x="411" y="105" rx="6" width="104" height="48" fill="#ec9249" opacity="0.090"/>
+<text x="463" y="136" text-anchor="middle">24.92%</text>
+<rect x="411" y="159" rx="6" width="104" height="48" fill="#ec9249" opacity="0.107"/>
+<text x="463" y="190" text-anchor="middle">24.77%</text>
+<rect x="411" y="213" rx="6" width="104" height="48" fill="#009b87" opacity="0.135"/>
+<text x="463" y="244" text-anchor="middle">25.46%</text>
+<rect x="411" y="267" rx="6" width="104" height="48" fill="#ec9249" opacity="0.098"/>
+<text x="463" y="298" text-anchor="middle">24.85%</text>
+<text x="573" y="90" text-anchor="middle">Head 4</text>
+<rect x="521" y="105" rx="6" width="104" height="48" fill="#009b87" opacity="0.083"/>
+<text x="573" y="136" text-anchor="middle">25.02%</text>
+<rect x="521" y="159" rx="6" width="104" height="48" fill="#009b87" opacity="0.097"/>
+<text x="573" y="190" text-anchor="middle">25.15%</text>
+<rect x="521" y="213" rx="6" width="104" height="48" fill="#ec9249" opacity="0.112"/>
+<text x="573" y="244" text-anchor="middle">24.73%</text>
+<rect x="521" y="267" rx="6" width="104" height="48" fill="#009b87" opacity="0.092"/>
+<text x="573" y="298" text-anchor="middle">25.10%</text>
+<text x="683" y="90" text-anchor="middle">Head 5</text>
+<rect x="631" y="105" rx="6" width="104" height="48" fill="#009b87" opacity="0.112"/>
+<text x="683" y="136" text-anchor="middle">25.26%</text>
+<rect x="631" y="159" rx="6" width="104" height="48" fill="#ec9249" opacity="0.110"/>
+<text x="683" y="190" text-anchor="middle">24.75%</text>
+<rect x="631" y="213" rx="6" width="104" height="48" fill="#009b87" opacity="0.177"/>
+<text x="683" y="244" text-anchor="middle">25.81%</text>
+<rect x="631" y="267" rx="6" width="104" height="48" fill="#ec9249" opacity="0.179"/>
+<text x="683" y="298" text-anchor="middle">24.18%</text>
+<text x="793" y="90" text-anchor="middle">Head 6</text>
+<rect x="741" y="105" rx="6" width="104" height="48" fill="#ec9249" opacity="0.199"/>
+<text x="793" y="136" text-anchor="middle">24.01%</text>
+<rect x="741" y="159" rx="6" width="104" height="48" fill="#ec9249" opacity="0.099"/>
+<text x="793" y="190" text-anchor="middle">24.84%</text>
+<rect x="741" y="213" rx="6" width="104" height="48" fill="#ec9249" opacity="0.311"/>
+<text x="793" y="244" text-anchor="middle">23.07%</text>
+<rect x="741" y="267" rx="6" width="104" height="48" fill="#009b87" opacity="0.449"/>
+<text x="793" y="298" text-anchor="middle">28.07%</text>
+<text x="903" y="90" text-anchor="middle">Head 7</text>
+<rect x="851" y="105" rx="6" width="104" height="48" fill="#009b87" opacity="0.089"/>
+<text x="903" y="136" text-anchor="middle">25.07%</text>
+<rect x="851" y="159" rx="6" width="104" height="48" fill="#009b87" opacity="0.085"/>
+<text x="903" y="190" text-anchor="middle">25.04%</text>
+<rect x="851" y="213" rx="6" width="104" height="48" fill="#009b87" opacity="0.124"/>
+<text x="903" y="244" text-anchor="middle">25.37%</text>
+<rect x="851" y="267" rx="6" width="104" height="48" fill="#ec9249" opacity="0.138"/>
+<text x="903" y="298" text-anchor="middle">24.52%</text>
+<text x="1013" y="90" text-anchor="middle">Head 8</text>
+<rect x="961" y="105" rx="6" width="104" height="48" fill="#009b87" opacity="0.121"/>
+<text x="1013" y="136" text-anchor="middle">25.34%</text>
+<rect x="961" y="159" rx="6" width="104" height="48" fill="#009b87" opacity="0.109"/>
+<text x="1013" y="190" text-anchor="middle">25.24%</text>
+<rect x="961" y="213" rx="6" width="104" height="48" fill="#009b87" opacity="0.093"/>
+<text x="1013" y="244" text-anchor="middle">25.11%</text>
+<rect x="961" y="267" rx="6" width="104" height="48" fill="#ec9249" opacity="0.163"/>
+<text x="1013" y="298" text-anchor="middle">24.31%</text>
+</g>
+<text x="30" y="362" font-size="17">Uniform weight = 25.00%</text>
+<text x="1070" y="362" text-anchor="end" font-size="17"><tspan fill="#006659">Teal above uniform</tspan> &#183; <tspan fill="#974707">Orange below uniform</tspan></text>
+</g></svg>

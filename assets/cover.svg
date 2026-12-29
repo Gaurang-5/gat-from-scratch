@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 362" width="1200" height="362" role="img" aria-labelledby="title desc">
+  <title id="title">Graph Attention Networks</title>
+  <desc id="desc">A PyTorch implementation of the 2018 paper. Three adjacent nodes and a self-loop contribute to one node's update.</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".2">
+      <stop stop-color="#101a30"/><stop offset="1" stop-color="#102e3c"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#b9e5ed" opacity=".16"/>
+    </pattern>
+    <radialGradient id="light">
+      <stop stop-color="#2bab9b" stop-opacity=".24"/><stop offset="1" stop-color="#2bab9b" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10 2.5 5Z" fill="#77eed5"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="362" rx="24" fill="url(#ink)"/>
+  <rect x="595" width="605" height="362" fill="url(#dots)"/>
+  <ellipse cx="886" cy="170" rx="307" ry="182" fill="url(#light)"/>
+  <g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+    <path d="M57 58h32" stroke="#ffbc82" stroke-width="4" stroke-linecap="round"/>
+    <text x="106" y="64" font-size="18" font-weight="600" letter-spacing="3" fill="#a4ccda">ICLR 2018</text>
+    <g font-weight="700" font-size="70" letter-spacing="-2">
+      <text x="54" y="155" fill="#f4f8fa">Graph Attention</text>
+      <text x="54" y="233" fill="#77eed5">Networks</text>
+    </g>
+    <text x="58" y="306" fill="#c2d6e0" font-size="25">Multi-head attention from scratch in PyTorch</text>
+  </g>
+  <g stroke="#42677a" stroke-width="1.7" fill="none">
+    <path d="M613 153 703 47 774 95 647 236 733 321 780 260 613 153 M703 47 846 30 774 95 613 153 M780 260 647 236 M780 260 886 326 1009 293 1067 157 1129 242 1157 84 1017 42 1067 157 1157 84 M1009 293 1129 242 M1017 42 846 30"/>
+    <circle cx="907" cy="177" r="133" stroke-dasharray="3 8" opacity=".7"/>
+    <circle cx="907" cy="177" r="83" stroke-dasharray="3 8" opacity=".7"/>
+  </g>
+  <g stroke="#6d94a6" stroke-width="2" fill="#163747">
+    <circle cx="613" cy="153" r="8"/><circle cx="703" cy="47" r="7"/><circle cx="647" cy="236" r="7"/>
+    <circle cx="733" cy="321" r="8"/><circle cx="846" cy="30" r="6"/><circle cx="886" cy="326" r="7"/>
+    <circle cx="1009" cy="293" r="8"/><circle cx="1129" cy="242" r="7"/><circle cx="1157" cy="84" r="8"/>
+    <circle cx="1017" cy="42" r="7"/>
+  </g>
+  <g fill="none" stroke="#77eed5" stroke-width="3.4" marker-end="url(#arrow)">
+    <path d="M801 111 870 154"/><path d="M807 242 871 201"/><path d="M1033 161 950 171"/>
+    <path d="M889 146 C847 64 985 64 932 141"/>
+  </g>
+  <g fill="#153f4c" stroke="#77eed5" stroke-width="3">
+    <circle cx="774" cy="95" r="26"/><circle cx="780" cy="260" r="26"/><circle cx="1067" cy="157" r="26"/>
+  </g>
+  <circle cx="907" cy="177" r="34" fill="#ffc088"/>
+  <g fill="#ebfff8" font-family="Menlo,Consolas,monospace" font-size="22" text-anchor="middle">
+    <text x="774" y="103">j</text><text x="780" y="268">k</text><text x="1067" y="165">l</text>
+    <text x="907" y="187" fill="#14293c" font-size="29" font-weight="700">i</text>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "dataset": "PPI",
+  "torch": "2.8.0",
+  "device": "cpu",
+  "smoke": true,
+  "runs": [
+    {
+      "seed": 0,
+      "graphs": 2,
+      "nodes": 4889,
+      "optimizer_steps": 1,
+      "train_loss": 0.6926100850105286
+    }
+  ]
+}
