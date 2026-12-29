@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://gaurang-bhatia-portfolio.vercel.app/#project/gat"><b>Interactive demo</b></a> &nbsp; · &nbsp;
   <a href="https://arxiv.org/abs/1710.10903"><b>Original paper</b></a> &nbsp; · &nbsp;
   <a href="gat.py"><b>Attention layer</b></a> &nbsp; · &nbsp;
   <a href="#run-it-locally"><b>Quick start</b></a> &nbsp; · &nbsp;
@@ -26,6 +27,8 @@ Each row summarizes **five independently initialized runs** on the same public s
 The closest result was Cora, 0.42 percentage points below the published mean. CiteSeer had the largest gap at 0.98 points. The [paper](https://arxiv.org/pdf/1710.10903) reports 100 runs per citation dataset. These five-run estimates give a smaller sample of initialization and dropout variability.
 
 ## Inside one neighborhood
+
+[Switch attention heads in the browser](https://gaurang-bhatia-portfolio.vercel.app/#project/gat) or [follow the model step by step](https://gaurang-bhatia-portfolio.vercel.app/#project/gat/architecture). The demo reads the recorded values below. It runs locally in the browser without training a new model.
 
 Take node 0 in Cora. It has three neighbors. Adding a self-loop gives each attention head four inputs. A uniform weighting would give each input 25%.
 
