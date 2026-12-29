@@ -1,0 +1,20 @@
+{
+  "dataset": "PPI",
+  "torch": "2.8.0",
+  "device": "cpu",
+  "smoke": false,
+  "runs": [
+    {
+      "seed": 0,
+      "epochs": 5,
+      "best_epoch": 5,
+      "validation_micro_f1": 0.5242753061540847,
+      "validation_loss": 0.49285534398891645,
+      "test_micro_f1": 0.5271740770470333
+    }
+  ],
+  "max_epochs": 5,
+  "patience": 100,
+  "mean_test_micro_f1": 0.5271740770470333,
+  "std_test_micro_f1": 0.0
+}

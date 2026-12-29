@@ -64,6 +64,8 @@ $$
 
 **PPI.** The model learns on 20 graphs, uses two others for validation and predicts 121 labels per node on two unseen graphs. A skip connection carries the first hidden representation around the middle layer. [Preprocessing](ppi_data.py) uses the [Stanford GraphSAGE archive](https://snap.stanford.edu/graphsage/) and fits feature scaling on training nodes alone. The [training loop](ppi.py) batches two graphs at a time and pools label decisions across both test graphs for micro-F1.
 
+The [five-epoch CPU pilot](results/ppi-pilot.json) reached **0.5272 test micro-F1** on 5,524 nodes with seed 0. This short run tested the full training and evaluation pipeline. The paper's PPI result averages ten runs trained with early stopping, so the two scores are not directly comparable.
+
 **Checkpoint selection.** The training limit is 1,000 epochs. Training stops after 100 epochs without a new best validation score or a new minimum validation loss. The selected checkpoint has the highest validation accuracy or micro-F1, with lower loss breaking ties. Only then does the runner evaluate the test split.
 
 ## Run it locally
